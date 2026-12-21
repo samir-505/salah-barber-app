@@ -62,8 +62,8 @@ void main() {
         slotIndex: 23, // 9:30 مساءً
       );
 
-      expect(
-        () => service.bookAppointment(
+      await expectLater(
+        service.bookAppointment(
           customerId: c2.id!,
           date: '2026-06-15',
           slotIndex: 23,
@@ -97,8 +97,8 @@ void main() {
       );
 
       // الفترة 0 (10:00 ص) والفترة 2 (11:00 ص) مضى وقتهما
-      expect(
-        () => service.bookAppointment(
+      await expectLater(
+        service.bookAppointment(
           customerId: c1.id!,
           date: '2026-06-15',
           slotIndex: 2,
@@ -108,8 +108,8 @@ void main() {
 
       // حظر الفترة 4 (12:00 م)
       await service.blockSlot('2026-06-15', 4, reason: 'استراحة');
-      expect(
-        () => service.bookAppointment(
+      await expectLater(
+        service.bookAppointment(
           customerId: c1.id!,
           date: '2026-06-15',
           slotIndex: 4,
