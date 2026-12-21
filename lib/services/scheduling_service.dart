@@ -3,7 +3,6 @@ import 'package:timezone/timezone.dart' as tz;
 import '../models/appointment.dart';
 import '../models/blocked_slot.dart';
 import '../models/customer.dart';
-import '../models/shop_settings.dart';
 import 'storage_interface.dart';
 import 'timezone_service.dart';
 
