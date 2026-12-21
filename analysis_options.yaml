@@ -1,0 +1,11 @@
+analyzer:
+  errors:
+    unused_import: warning
+    dead_code: warning
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - avoid_print
+    - use_key_in_widget_constructors
